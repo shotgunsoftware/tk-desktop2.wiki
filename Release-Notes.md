@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.8
+**2018-May-08**
+
+
+
+*Details:*
+
+Bug fixes to web sockets file selection 
+
+
 # v0.2.7
 **2018-May-03**
 
@@ -85,6 +95,8 @@ Initial version.
 
 # v0.0.0
 Placeholder
+
+
 
 
 
