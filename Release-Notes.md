@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.12
+**2018-Aug-07**
+
+No longer allows Websockets connections from sites we're not already authenticated with. These connection attempts are rejected and the user is alerted the first time this occurs per tk-desktop2 session.
+
 # v0.2.11
 **2018-Jul-27**
 
