@@ -6,7 +6,11 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.3.1
 **2018-Sep-20**
 
-Minor bug fix for an improperly named variable.
+First full release candidate of the desktop2 engine for Shotgun Create!
+
+*Details:*
+
+This release contains a minor bug fix related to a variable name, but more importantly it is the first public release of the tk-desktop2 engine! This engine implements Toolkit integration with Shotgun Create, and provides the necessary functionality for DCC launching and browser integration.
 
 # v0.3.0
 **2018-Sep-19**
