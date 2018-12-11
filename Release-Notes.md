@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.2
+**2018-Dec-10**
+
+Switched to the official SG icon.
+
+*Details:*
+
+The decision was made to use the official SG logo for the engine icon instead of the Shotgun Create icon. No other changes have been made to the engine, so it is functionally identical to the previous release.
+
 # v1.0.1
 **2018-Dec-06**
 
