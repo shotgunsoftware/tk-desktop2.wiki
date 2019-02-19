@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.3
+**2019-Feb-19**
+
+Resolves an issue on Windows 7 where user name comparisons could fail due to case sensitivity.
+
+*Details:*
+
+When comparing the currently-logged-in user against the user requesting menu actions via browser integration, we now make sure we're doing so in a case insensitive manner. Prior to this fix, we saw issues on Windows 7 where a user might accidentally log in with mixed casing and cause a false negative that resulted in browser integration being denied.
+
 # v1.0.2
 **2018-Dec-10**
 
@@ -148,7 +157,6 @@ Initial version.
 
 # v0.0.0
 Placeholder
-
 
 
 
