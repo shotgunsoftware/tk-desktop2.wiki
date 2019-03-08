@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.1.0
+**2019-mar-08**
+
+Add display of DCC icons in DCC context menus.
+
+*Details:*
+
+The DCC context menu is now presented with both names and icons. There was also an update to the payload format exchanged between the Python & the C++ code to JSON. The later does break compatibility with older version of Create.
+
 # v1.0.3
 **2019-Feb-19**
 
