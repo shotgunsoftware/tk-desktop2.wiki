@@ -6,11 +6,13 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.1.0
 **2019-mar-08**
 
-Add display of DCC icons in DCC context menus.
+Update payload format exchanged between Python & C++ to JSON.
 
 *Details:*
 
-The DCC context menu is now presented with both names and icons. There was also an update to the payload format exchanged between the Python & the C++ code to JSON. The later does break compatibility with older version of Create.
+Change the format of the payload exchanged from Python to C++ to JSON. The latter can easily be used in C++/Qt whereas a Python pickle is a more opaque type and would require custom parsing from the C++ code. To keep compatibility for now, until more code is updated, the original Python pickle is added as a payload in the JSON string. The whole immediate point is to be able to extract the newly added icon path from C++ code so it can be sent to the front end React code.
+
+Another important change being that the Python code is now reducing sending menu item with messages about whether there are no actions or config etc. This is now left to the UI front end. Sending normal operation strings from the Python was making localization harder on the UI front end.
 
 # v1.0.3
 **2019-Feb-19**
