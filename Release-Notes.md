@@ -3,6 +3,28 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.2.0
+**2019-July-21**
+
+Improvements to websockets protocol.
+
+*Details:*
+
+- Adds new websockets interfaces:
+  - `list_supported_commands` enumerates the commands supported by the server
+  - `sgc_open_task` opens a task or version inside SG create.
+  - `sgc_open_task_board` opens the task board inside SG create
+- Refactored the entity path class to be more complete
+- Better factory interfaces for websockets commands
+- engine errors are now reported back to the SGC UI via toasts
+- added exception traps in strategic places so that errors aren't just dissapearing
+- added error checks for things like missing certs
+- added error messages sent on force disconnect on user/site mismatch
+- port preference support
+- lots of refactoring and simplification.
+
+
+
 # v1.1.0
 **2019-mar-08**
 
