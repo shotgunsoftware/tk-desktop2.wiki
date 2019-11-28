@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.1
+**2019-Nov-28**
+
+Fixes an issue where Toolkit applications could not be launched from Shotgun Create after a software update.
+
 # v1.3.0
 **2019-Oct-29**
 
